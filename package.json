@@ -1,0 +1,14 @@
+{
+  "name": "bugmd-funnel-tests",
+  "version": "1.0.0",
+  "description": "Playwright E2E tests for BugMD Pest Defense Pro quiz funnel",
+  "type": "module",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0"
+  }
+}
